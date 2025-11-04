@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tucker Cyber - The Official J.R. Tucker High School Cybersecurity Club</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #050505;
+        }
+        .font-mono {
+            font-family: 'Fira Code', monospace;
+        }
+        .hero-bg {
+            background-color: #050505;
+            background-image:
+                radial-gradient(circle at 25% 25%, #1a1a1a 2%, transparent 2%),
+                radial-gradient(circle at 75% 75%, #1a1a1a 2%, transparent 2%);
+            background-size: 50px 50px;
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        }
+        .nav-link {
+            transition: all 0.2s ease-in-out;
+        }
+        .nav-link:hover {
+            color: #3B82F6; /* blue-600 */
+            text-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+        }
+        .section-header {
+            border-bottom: 2px solid #3B82F6;
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-black/50 backdrop-blur-lg border-b border-gray-800">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold tracking-tighter">Tucker <span class="text-blue-500 text-glow">Cyber</span></h1>
+            <nav class="hidden md:flex space-x-6 font-semibold">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#activities" class="nav-link">Activities</a>
+                <a href="#competitions" class="nav-link">Competitions</a>
+                <a href="#schedule" class="nav-link">Schedule</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <a href="#contact" class="bg-blue-600 text-white font-semibold px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors">Join The Club</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-bg text-center py-24 md:py-40">
+            <div class="container mx-auto px-4">
+                <h2 class="text-5xl md:text-8xl font-black tracking-tighter mb-4 text-glow">
+                    Hack. Defend. Compete.
+                </h2>
+                <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 mb-8">
+                    The official headquarters for the J.R. Tucker High School Cybersecurity Club. We are a community of students dedicated to exploring the world of digital security, competing at a national level, and building the skills of tomorrow.
+                </p>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 md:py-28 bg-[#111111]">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-4xl font-bold tracking-tighter inline-block section-header pb-2 px-4 mb-4">Our Mission</h3>
+                <p class="max-w-4xl mx-auto text-lg text-gray-400">
+                    Tucker Cyber was founded to create a space for students of all skill levels to develop tangible cybersecurity skills. This year, our mission is to prepare members for individual success in the <span class="font-bold text-blue-400">National Cyber League (NCL)</span>, and to explore creative problem-solving in <span class="font-bold text-emerald-400">hackathons and Capture the Flag (CTF)</span> events. Whether you're a future programmer or just curious about how the internet works, you have a place here. We believe in learning by doing and challenging ourselves to be the best.
+                </p>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="py-20 md:py-28">
+            <div class="container mx-auto px-4">
+                <h3 class="text-4xl font-bold tracking-tighter text-center inline-block section-header pb-2 px-4 mb-12">Beyond Competitions</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Activity Card 1 -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-purple-400">Weekly Tech Workshops</h4>
+                        <p class="text-gray-400">
+                            Hands-on sessions where we dive deep into new topics. From mastering the Linux command line and writing Python security scripts to understanding network protocols, this is where we build our core skills.
+                        </p>
+                    </div>
+                    <!-- Activity Card 2 -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-yellow-400">Guest Speaker Series</h4>
+                        <p class="text-gray-400">
+                           We bring in professionals from the cybersecurity industry—pentesters, digital forensics investigators, and security analysts—to share their experiences and give us a glimpse into real-world careers.
+                        </p>
+                    </div>
+                    <!-- Activity Card 3 -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-pink-400">Lockpicking & Physical Security</h4>
+                        <p class="text-gray-400">
+                           Security isn't just digital. We host a 'Lockpicking Village' where members can learn the fundamentals of physical security and the ethics behind it in a safe, controlled environment.
+                        </p>
+                    </div>
+                    <!-- Activity Card 4 -->
+                     <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-cyan-400">Homelab & Project Nights</h4>
+                        <p class="text-gray-400">
+                           Dedicated time for members to work on personal projects. Build your own home server, set up a Raspberry Pi, or collaborate on a new security tool. This is your space to experiment and create.
+                        </p>
+                    </div>
+                    <!-- Activity Card 5 -->
+                     <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-orange-400">Career & College Prep</h4>
+                        <p class="text-gray-400">
+                           We help you get ready for the future. We run sessions on tech-resume writing, practice for technical interviews, and discuss certifications that can give you a head start in the industry.
+                        </p>
+                    </div>
+                     <!-- Activity Card 6 -->
+                     <div class="bg-gray-900 p-8 rounded-xl border border-gray-800/50">
+                        <h4 class="text-2xl font-bold mb-3 text-red-400">Community Outreach</h4>
+                        <p class="text-gray-400">
+                           We believe in sharing our knowledge. Our members get opportunities to teach younger students about internet safety and run introductory coding workshops at local middle schools.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitions Section -->
+        <section id="competitions" class="py-20 md:py-28 bg-[#111111]">
+            <div class="container mx-auto px-4">
+                <h3 class="text-4xl font-bold tracking-tighter text-center inline-block section-header pb-2 px-4 mb-12">Our Main Arena</h3>
+                <div class="max-w-5xl mx-auto">
+                     <!-- National Cyber League Card -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-blue-800/50 mb-10">
+                        <h4 class="text-3xl font-bold mb-3 text-blue-400">National Cyber League (NCL)</h4>
+                        <p class="text-lg font-semibold mb-4">Individual & Team Challenge</p>
+                        <p class="text-gray-400 mb-4">
+                            The NCL season is in two parts. First, prove your skills in the **Individual Competition**, which is happening right now. Then, join forces with club members for the **Team Competition** in November to tackle complex, real-world scenarios.
+                        </p>
+                        <p class="text-gray-400">
+                           After the season, you get a personalized Scouting Report that details your strengths and weaknesses—an invaluable tool for college applications and career prep.
+                        </p>
+                    </div>
+                    <!-- Hackathons & CTFs Card -->
+                    <div class="bg-gray-900 p-8 rounded-xl border border-emerald-800/50">
+                        <h4 class="text-3xl font-bold mb-3 text-emerald-400">CTFs & Training Platforms</h4>
+                        <p class="text-lg font-semibold mb-4">Our Training Grounds</p>
+                        <p class="text-gray-400">
+                            We use platforms like PicoCTF and CyberStart America during our meetings to practice the skills needed for the NCL. Capture the Flag (CTF) events challenge us to think like hackers, diving into cryptography, web exploitation, and reverse engineering to find hidden "flags."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule Section -->
+        <section id="schedule" class="py-20 md:py-28">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-4xl font-bold tracking-tighter inline-block section-header pb-2 px-4 mb-12">Club Calendar & Key Dates</h3>
+                <div class="max-w-3xl mx-auto text-left bg-gray-900 rounded-lg p-8 border border-gray-700">
+                    <div class="p-4 mb-8 bg-blue-900/50 border border-blue-500 rounded-lg">
+                        <h4 class="font-bold text-xl text-blue-300">Club Update: NCL Season is LIVE!</h4>
+                        <p class="text-blue-300/80 mt-2">
+                           The NCL season is underway! The **Individual Competition is happening now**, and we are forming groups for the **Team Competition in November**. Reach out to a student leader to get involved immediately.
+                        </p>
+                    </div>
+
+                    <h4 class="text-2xl font-bold mb-4">Regular Meetings</h4>
+                    <p class="text-lg text-gray-400 mb-8">Club meetings will be held weekly. Final time and location TBD. Check back for updates!</p>
+                    
+                    <h4 class="text-2xl font-bold mb-4 border-t border-gray-700 pt-6">NCL Fall 2025 Season</h4>
+                    <ul class="space-y-4 font-mono text-lg">
+                        <li class="flex justify-between"><span class="text-gray-300">Preseason (Practice):</span> <span class="font-bold text-gray-500">COMPLETE</span></li>
+                        <li class="flex justify-between"><span class="text-gray-300">Individual Competition:</span> <span class="font-bold text-yellow-400">HAPPENING NOW (Mid-Oct)</span></li>
+                        <li class="flex justify-between"><span class="text-gray-300">Team Competition:</span> <span class="font-bold text-green-400">November</span></li>
+                        <li class="flex justify-between"><span class="text-gray-300">Scouting Reports:</span> <span class="font-bold text-green-400">December</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="py-20 md:py-28 bg-[#111111]">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-4xl font-bold tracking-tighter inline-block section-header pb-2 px-4 mb-12">Our Team</h3>
+                <div class="max-w-4xl mx-auto">
+                    <div class="mb-10">
+                        <h4 class="text-2xl font-bold text-blue-400">Faculty Sponsor</h4>
+                        <p class="text-xl font-semibold">Mrs. Elmubarak</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-emerald-400">Student Leadership</h4>
+                        <p class="text-xl font-semibold">Aditya Purohit and Harsha Kohale</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact / Join Section -->
+        <section id="contact" class="py-20 md:py-28">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-5xl font-black tracking-tighter mb-4">Ready to Join?</h3>
+                <p class="text-xl text-gray-400 mb-8 max-w-2xl mx-auto">
+                    The best way to get started is to come to our meetings. If you have any questions, feel free to reach out to one of the student leaders.
+                </p>
+                <div class="mt-4 flex justify-center space-x-6">
+                    <a href="mailto:hcps-kohaleh@henricostudents.org" class="bg-blue-600 text-white font-bold px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors text-lg">Email Harsha</a>
+                    <a href="mailto:hcps-purohitah@henricostudents.org" class="bg-blue-600 text-white font-bold px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors text-lg">Email Aditya</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-6">
+        <div class="container mx-auto px-4 text-center text-gray-500">
+            <p>&copy; 2025 Tucker Cyber. All Rights Reserved.</p>
+            <p class="text-sm">J.R. Tucker High School</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
